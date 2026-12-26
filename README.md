@@ -3,6 +3,7 @@ Using Yahoo Finance, this project allows you to buy and sell stocks, keeping tra
 The program also allows you to gain information about the stock such as a description and a history of its prices. 
 
 There are 3 iterations of this project:
+
 -PortfolioTracker.py was the first one and it was written so I could get more experience using Python and calling other files in my code.
 
 -PortfolioTrackerPandas.py was second and it was written so I could gain more experience with pandas and actively us it in code.
